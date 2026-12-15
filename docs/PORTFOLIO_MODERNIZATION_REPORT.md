@@ -2,7 +2,7 @@
 
 ## Overall status
 
-**PARTIALLY COMPLETE** pending production verification and replacement of the currently linked PDF with the latest approved CV. The implementation and local validation pass; the linked PDF is a valid two-page CV, but its extracted text still contains the older `4+ years` wording and no `5 years` wording. It was not modified or regenerated.
+**PARTIALLY COMPLETE** because the latest approved CV replacement is unavailable. The implementation, local validation, GitHub push, and production verification pass; the linked PDF is a valid two-page CV, but its extracted text still contains the older `4+ years` wording and no `5 years` wording. It was not modified or regenerated.
 
 ## Implementation completed
 
@@ -123,12 +123,14 @@ Representative artifacts include:
 ## Git and deployment
 
 - Previous modernization commit: `5236f79`.
-- Remaining validation/fix commit: to be recorded after final staging.
+- Validation/fix commit: `eac6f33`.
+- Remote `origin/main` verified at `eac6f33be4d08a85d921081afd8d9c1970fa4dda`.
 - Unrelated existing worktree changes were preserved: deletion of `scripts/generate-project-pages.py`, added `assets/projects/*/upwork/` directories, and `scripts/sync-project-screens.sh`.
-- Production deployment is not yet verified in this report; the final step is to push `main`, wait for GitHub Pages, and load the production URL.
+- GitHub Pages production verification: **PASS**. The live homepage contains the new Senior Software Engineer | Flutter Specialist title and 5-year About copy. The live Bank of Jordan and CRM routes, CSS/JS assets, and renamed CV all returned HTTP 200 after propagation.
+- Production URL verified: `https://khaledalmahamid.github.io/portfolio/`.
 
 ## Remaining blockers
 
 1. The latest approved CV PDF is unavailable; the current file must remain unchanged until the correct replacement is provided.
 2. LinkedIn blocks automated validation with a `999` response; the user-provided URL remains in place.
-3. Production verification is pending the final push and GitHub Pages propagation.
+3. The latest approved CV replacement remains pending user supply.
