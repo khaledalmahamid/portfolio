@@ -242,6 +242,9 @@
 
     function init() {
         document.querySelectorAll('a[href*="#tools"]').forEach((link) => link.closest('li')?.remove());
+        document.querySelectorAll('a[href*="github.com/"]').forEach((link) => {
+            link.href = link.href.replace(/github\.com\/K-Almahamid/i, 'github.com/khaledalmahamid');
+        });
         const slug = getSlugFromPage();
         const routeMeta = slug ? window.projectRoutes.bySlug[slug] : null;
         if (!routeMeta) {

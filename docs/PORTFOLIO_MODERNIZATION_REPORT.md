@@ -1,73 +1,134 @@
 # Portfolio Modernization Report
 
-## Status
+## Overall status
 
-Completed on the working tree. The implementation preserves the existing vanilla HTML/CSS/JS architecture, bilingual resources, theme persistence, project assets, and GitHub Pages-friendly static routes.
+**PARTIALLY COMPLETE** pending production verification and replacement of the currently linked PDF with the latest approved CV. The implementation and local validation pass; the linked PDF is a valid two-page CV, but its extracted text still contains the older `4+ years` wording and no `5 years` wording. It was not modified or regenerated.
 
-## Initial audit findings
+## Implementation completed
 
-- Static site with shared `project-detail.js`, `project-page.js`, `i18n.js`, and `projects-content.js` modules; no package manager or build step is present.
-- Professional title, hero copy, About copy, footer copy, and several metadata values were outdated.
-- Experience contained an incorrect HR Global end date and unsupported `App Aliases` wording.
-- Skills and Tools & Technologies duplicated information.
-- Project cards mixed featured engineering work with UI concepts and included inactive `#` store links.
-- GitHub links used `K-Almahamid` instead of the requested `khaledalmahamid` URL.
-- The supplied CV was present and was renamed to `Khaled_Almahamid_Senior_Flutter_Developer_CV.pdf` without modifying its contents.
-
-## Completed changes
-
-- Updated identity to **Senior Software Engineer | Flutter Specialist** in the hero, About, footer, metadata, and Arabic localization.
-- Updated the site description to communicate 5 years of professional experience without implying five years of exclusive employment.
-- Added the PSUT Flutter Development Trainer entry with its 80-hour duration and AI-assisted engineering scope.
-- Corrected Bank of Jordan, HR Global, Recovery Jordan, and Freelance experience presentation and responsibilities.
-- Replaced the duplicated skills inventory with one reusable, data-driven 12-category Technical Skills renderer in English and Arabic.
-- Removed the standalone Tools section and its navigation entry.
-- Added visible Featured Projects and Additional Projects/UI Concepts group hierarchy, including Bank of Jordan and CRM Application entries.
+- Preserved the existing static vanilla HTML/CSS/JS architecture, bilingual resources, theme persistence, project assets, and GitHub Pages routes.
+- Updated the professional identity to **Senior Software Engineer | Flutter Specialist** across the homepage, footer, metadata, and Arabic UI.
+- Updated the website copy to communicate 5 years of professional experience without implying five years of exclusive employment.
+- Added the PSUT Flutter Development Trainer experience with the 80-hour program and AI-assisted software engineering scope.
+- Corrected Bank of Jordan, HR Global, Recovery Jordan, and Freelance experience copy.
+- Replaced the duplicated skills inventory with one data-driven 12-category Technical Skills renderer in English and Arabic.
+- Removed the standalone Tools section and navigation entry.
+- Added Featured Projects / Additional Projects & UI Concepts hierarchy.
+- Added neutral shared-renderer detail routes for Bank of Jordan and CRM Application.
 - Standardized Experts World and Nickname Lab naming.
-- Removed unverified placeholder store buttons from cards and project detail routes.
-- Added shared responsive layout rules for skill cards, project hierarchy, experience metadata, and project detail pages.
-- Updated CV download path and GitHub links.
-- Added a validation script at `scripts/validate-portfolio.py`.
+- Restored only externally verified project links for Bank of Jordan, Black Iris, Experts World, and GameCard.
+- Removed all unverified placeholder store buttons at runtime.
+- Fixed Arabic project-content merging so existing Arabic translations are not overwritten by English concept copy.
+- Added shared responsive rules for skill categories, project cards, experience metadata, and project details.
+- Added representative screenshots under `docs/screenshots/`.
 
-## Responsive and browser validation
+## Responsive validation
 
-Validated in the local in-app browser at the default desktop viewport and an explicit 390px viewport:
+Executed `scripts/validate-portfolio.py` with Playwright against the local static site.
 
-- Homepage rendered successfully.
-- No horizontal overflow at the checked viewport sizes.
-- 12 Technical Skills categories rendered.
-- Tools section absent from the DOM.
-- Placeholder `#` store links absent.
-- Arabic toggle changed document direction to RTL and updated localized content.
-- Dark mode toggle changed theme state.
-- Brainogram detail page rendered through the shared detail renderer with the new intro/technology layout.
+Validated homepage widths:
 
-The repository validation script could not run because the environment does not have the Python `playwright` package installed. No Lighthouse measurement was fabricated.
+`320, 375, 390, 430, 768, 1024, 1280, 1440, 1920, 2560px`
 
-## Accessibility and performance notes
+For every viewport, the test verified:
 
-Existing skip navigation, semantic headings, labelled form controls, focus styles, reduced-motion support, lazy-loaded project images, and keyboard-accessible screenshot buttons were preserved. The new content avoids artificial proficiency scores and avoids rendering unverified external links.
+- No horizontal overflow.
+- Sticky navbar remains at the top.
+- 12 Technical Skills categories render.
+- Obsolete Tools section is absent.
+- No `#` store links remain in the rendered UI.
+- English homepage rendering.
+- Arabic RTL rendering and localization parity.
+- Dark-mode toggle.
+- Missing local assets.
+- Browser console errors.
 
-## CV and deployment
+Result: **PASS**.
 
-The approved PDF was available locally and is linked from the hero using the professional filename above. GitHub Pages base-relative paths and existing project slugs were preserved. Production deployment was not claimed or verified from this environment.
+## Project detail validation
+
+All 19 internal project routes were loaded and checked at 390px and 1440px:
+
+Brainogram, Bank of Jordan, Taxi K, CRM Application, Black Iris, Experts World, Nickname Lab, BOOKLY, PULSE, HAVEN, ORBIT, VYRO, MEDŌRA, NOVA, DRIVEON, Gamecard, Elegant Flower, Masrafji, and WashApp.
+
+Each route was checked for a visible project heading, shared intro layout, technologies section, no obsolete Tools link, no horizontal overflow, and no console errors. Screenshot galleries were present and loaded for the projects that have manifests; simple projects correctly omit empty galleries.
+
+Result: **PASS**.
+
+## Verified external links
+
+Verified with public listings or direct requests:
+
+- [Bank of Jordan](https://bankofjordan.com/)
+- [Black Iris on Google Play](https://play.google.com/store/apps/details?id=com.blackiris.app)
+- [Experts World on Google Play](https://play.google.com/store/apps/details?id=com.expertsworldmarketing.app)
+- [Experts World on the App Store](https://apps.apple.com/us/app/experts-world/id6670723134)
+- [GameCard on Google Play](https://play.google.com/store/apps/details?id=fun.gamecard.gamecard)
+- [GitHub profile](https://github.com/khaledalmahamid)
+
+LinkedIn remains the user-provided profile URL, but automated validation returned a tool-level `999` response and the page blocks automated inspection. It was retained rather than replaced or invented.
+
+Other project store/website links remain hidden because no public URL could be verified from repository history or public listings.
+
+## CV verification
+
+The linked file is `Khaled_Almahamid_Senior_Flutter_Developer_CV.pdf`. It is a valid, unencrypted, tagged, two-page PDF and is served from the GitHub Pages-compatible root-relative path. The file is byte-identical to the repository’s previous CV under its old filename.
+
+The latest approved replacement CV was not available in the repository. The current PDF contains older extracted wording (`4+ years`) and does not contain `5 years`; it was intentionally preserved without modification. Replace it only when the approved PDF is supplied.
+
+## Automated and browser results
+
+- `scripts/validate-portfolio.py`: **PASS**.
+- Playwright Chromium runtime installed and used successfully.
+- 10 homepage viewports validated.
+- 19 internal detail routes validated at mobile and desktop widths.
+- Missing local assets: **0**.
+- Browser console errors: **0**.
+- CV download response: **HTTP 200**.
+- JavaScript syntax checks: **PASS** for all root `.js` files.
+- `git diff --check`: **PASS**.
+
+Lighthouse local homepage run:
+
+- Performance: **96**
+- Accessibility: **96**
+- Best Practices: **100**
+- SEO: **100**
+- First Contentful Paint: **2.2s**
+- Largest Contentful Paint: **2.2s**
+- Total Blocking Time: **0ms**
+- Cumulative Layout Shift: **0**
+
+These are local measurements, not production measurements.
+
+## Screenshot paths
+
+Representative artifacts include:
+
+- `docs/screenshots/homepage-1440.png`
+- `docs/screenshots/homepage-390.png`
+- `docs/screenshots/homepage-arabic-390.png`
+- `docs/screenshots/homepage-dark-390.png`
+- `docs/screenshots/technical-skills-mobile.png`
+- `docs/screenshots/experience-mobile.png`
+- `docs/screenshots/featured-projects-mobile.png`
+- `docs/screenshots/brainogram-detail.png`
+- `docs/screenshots/bank-of-jordan-detail.png`
+- `docs/screenshots/taxik-detail.png`
+- `docs/screenshots/crm-application-detail.png`
+- `docs/screenshots/black-iris-detail.png`
+- `docs/screenshots/expert-world-detail.png`
+- `docs/screenshots/nicknamelab-detail.png`
+
+## Git and deployment
+
+- Previous modernization commit: `5236f79`.
+- Remaining validation/fix commit: to be recorded after final staging.
+- Unrelated existing worktree changes were preserved: deletion of `scripts/generate-project-pages.py`, added `assets/projects/*/upwork/` directories, and `scripts/sync-project-screens.sh`.
+- Production deployment is not yet verified in this report; the final step is to push `main`, wait for GitHub Pages, and load the production URL.
 
 ## Remaining blockers
 
-- The supplied PDF text still contains older CV wording in places; it was intentionally not regenerated or altered.
-- Official public store URLs for projects were not available in repository evidence, so those actions remain hidden.
-- Playwright package installation and Lighthouse execution were unavailable in the sandbox.
-- Existing unrelated working-tree changes (`scripts/generate-project-pages.py` deletion and added `upwork` assets/script) were preserved and not modified.
-
-## Validation commands
-
-```text
-node --check script.js
-node --check i18n.js
-node --check project-detail.js
-node --check project-page.js
-node --check projects-content.js
-node --check projects-screenshots.js
-node --check site-paths.js
-node --check project-routes.js
-```
+1. The latest approved CV PDF is unavailable; the current file must remain unchanged until the correct replacement is provided.
+2. LinkedIn blocks automated validation with a `999` response; the user-provided URL remains in place.
+3. Production verification is pending the final push and GitHub Pages propagation.

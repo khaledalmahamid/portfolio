@@ -81,6 +81,7 @@ const translations = {
             previewScreenshot: 'View full-size screenshot',
             screenshots: 'Screenshots',
             tech: 'Technologies',
+            officialWebsite: 'Official website',
             brain: {
                 name: 'Brainogram',
                 desc: 'Full-stack AI trading platform for Gold & Silver markets — Flutter mobile, FastAPI backend, and real-time analysis pipeline.',
@@ -312,6 +313,7 @@ const translations = {
             previewScreenshot: 'عرض لقطة الشاشة بالحجم الكامل',
             screenshots: 'لقطات الشاشة',
             tech: 'التقنيات',
+            officialWebsite: 'الموقع الرسمي',
             brain: {
                 name: 'Brainogram',
                 desc: 'منصة تداول بالذكاء الاصطناعي متكاملة لأسواق الذهب والفضة — تطبيق Flutter، خلفية FastAPI، وخط تحليل فوري.',
@@ -514,4 +516,41 @@ const experienceTranslations = {
         recovery: { role: 'مطور Flutter وقائد فريق تقنية المعلومات', l1: 'قيادة فريق تقنية معلومات صغير وجمع متطلبات العملاء وتحويل احتياجات العمل إلى مواصفات تقنية قابلة للتنفيذ.', l2: 'تقسيم المتطلبات المعتمدة إلى مهام تطوير وتنسيق توزيعها ضمن الفريق والمشاركة المباشرة في التنفيذ.', l3: 'إدارة دورة تطوير أكثر من 8 تطبيقات Android وiOS وتقليل أحجام التطبيقات حتى 60% عبر تحسين الكود والأصول.' },
         freelance: { role: 'مطور Flutter مستقل', l1: 'تسليم أكثر من 7 تطبيقات Flutter في النقل والتكنولوجيا المالية والتجارة الإلكترونية ومجالات أعمال أخرى.', l2: 'تطوير تطبيقات جوال تتضمن التتبع الفوري وسير العمل المالي وإدارة التجار.', l3: 'تكامل بوابات الدفع وخدمات الطرف الثالث وواجهات الخلفية والمساهمة في تسليم المنتجات من البداية إلى النهاية عند الحاجة.' }
     }
+};
+
+translations.en.projects.bank = {
+    name: 'Bank of Jordan',
+    subtitle: 'Enterprise Mobile Banking Application',
+    body: 'A professional contribution to the modernization of an enterprise mobile banking application. The work focused on new feature delivery, legacy code improvements, application integrity, and Flutter-to-native Android and iOS integration.',
+    l1: 'Contributed to Clean Architecture, BLoC state management, and reusable application components.',
+    l2: 'Developed new features and improved existing functionality without claiming ownership of the full banking product.',
+    l3: 'Implemented Google Play Integrity API and native integrations using Method Channels, Kotlin, and Swift.',
+    tech: 'Flutter • Dart • Clean Architecture • BLoC • Google Play Integrity API • Method Channels • Kotlin • Swift • REST APIs',
+    external: 'https://bankofjordan.com/'
+};
+translations.ar.projects.bank = {
+    name: 'بنك الأردن',
+    subtitle: 'تطبيق مصرفي مؤسسي للجوال',
+    body: 'مساهمة مهنية في تحديث تطبيق مصرفي مؤسسي للجوال، مع التركيز على تطوير الميزات وتحسين الكود القديم وسلامة التطبيق والتكامل بين Flutter والمنصات الأصلية Android وiOS.',
+    l1: 'المساهمة في Clean Architecture وإدارة الحالة عبر BLoC والمكونات القابلة لإعادة الاستخدام.',
+    l2: 'تطوير ميزات جديدة وتحسين الوظائف الحالية دون ادعاء ملكية المنتج المصرفي بالكامل.',
+    l3: 'تطبيق Google Play Integrity API والتكاملات الأصلية باستخدام Method Channels وKotlin وSwift.',
+    tech: 'Flutter • Dart • Clean Architecture • BLoC • Google Play Integrity API • Method Channels • Kotlin • Swift • REST APIs',
+    external: 'https://bankofjordan.com/'
+};
+translations.en.projects.crm = {
+    name: 'CRM Application',
+    subtitle: 'Customer Relationship Management',
+    body: 'A customer relationship management mobile application focused on reliable data access in changing network conditions. The presentation remains neutral because the official product name and confidential workflows are not public.',
+    l1: 'Implemented online/offline behavior with local data handling and caching strategies.',
+    l2: 'Supported synchronization and connectivity-aware error handling for dependable application behavior.',
+    tech: 'Flutter • Dart • SQLite • Caching • Synchronization • Connectivity Handling • REST APIs'
+};
+translations.ar.projects.crm = {
+    name: 'تطبيق CRM',
+    subtitle: 'إدارة علاقات العملاء',
+    body: 'تطبيق جوال لإدارة علاقات العملاء يركز على الوصول الموثوق للبيانات في ظروف الاتصال المتغيرة. نحافظ على الاسم المحايد لعدم توفر الاسم الرسمي وتفاصيل سير العمل السرية بشكل علني.',
+    l1: 'تنفيذ سلوك Online/Offline مع التعامل المحلي مع البيانات واستراتيجيات التخزين المؤقت.',
+    l2: 'دعم المزامنة ومعالجة الأخطاء المرتبطة بالاتصال لضمان موثوقية التطبيق.',
+    tech: 'Flutter • Dart • SQLite • التخزين المؤقت • المزامنة • معالجة الاتصال • REST APIs'
 };

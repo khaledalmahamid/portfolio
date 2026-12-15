@@ -120,14 +120,14 @@
         if (first) first.before(label(currentLang === 'ar' ? 'المشاريع المميزة' : 'Featured Projects'));
         if (first) {
             const featured = [
-                { id: 'bank-jordan', name: currentLang === 'ar' ? 'بنك الأردن' : 'Bank of Jordan', category: currentLang === 'ar' ? 'تطبيق مصرفي مؤسسي' : 'Enterprise Mobile Banking Application', desc: currentLang === 'ar' ? 'تحديث تطبيق مصرفي مؤسسي وتطوير ميزات باستخدام Flutter وClean Architecture والتكامل الأصلي.' : 'Enterprise mobile banking modernization and feature development using Flutter, Clean Architecture, and native integration.' },
-                { id: 'crm-application', name: currentLang === 'ar' ? 'تطبيق CRM' : 'CRM Application', category: currentLang === 'ar' ? 'إدارة علاقات العملاء' : 'Customer Relationship Management', desc: currentLang === 'ar' ? 'تجربة جوال موثوقة مع سلوك Online/Offline وتخزين محلي وتخزين مؤقت ومزامنة.' : 'Reliable mobile experience with online/offline behavior, local data handling, caching, and synchronization.' }
+                { id: 'bank-jordan', slug: 'bank-of-jordan', name: currentLang === 'ar' ? 'بنك الأردن' : 'Bank of Jordan', category: currentLang === 'ar' ? 'تطبيق مصرفي مؤسسي' : 'Enterprise Mobile Banking Application', desc: currentLang === 'ar' ? 'تحديث تطبيق مصرفي مؤسسي وتطوير ميزات باستخدام Flutter وClean Architecture والتكامل الأصلي.' : 'Enterprise mobile banking modernization and feature development using Flutter, Clean Architecture, and native integration.' },
+                { id: 'crm-application', slug: 'crm-application', name: currentLang === 'ar' ? 'تطبيق CRM' : 'CRM Application', category: currentLang === 'ar' ? 'إدارة علاقات العملاء' : 'Customer Relationship Management', desc: currentLang === 'ar' ? 'تجربة جوال موثوقة مع سلوك Online/Offline وتخزين محلي وتخزين مؤقت ومزامنة.' : 'Reliable mobile experience with online/offline behavior, local data handling, caching, and synchronization.' }
             ];
             featured.reverse().forEach((item, offset) => {
                 const card = document.createElement('article');
                 card.className = 'project-card project-card--featured project-card--compact';
                 card.dataset.project = item.id;
-                card.innerHTML = `<header class="project-card-head"><span class="project-card-index mono" aria-hidden="true">${offset === 0 ? '03' : '02'}</span><h3 class="project-name"></h3></header><p class="project-category"></p><p class="project-description"></p><div class="project-card-actions"><span class="project-card-note">${currentLang === 'ar' ? 'مساهمة مهنية' : 'Professional contribution'}</span></div>`;
+                card.innerHTML = `<header class="project-card-head"><span class="project-card-index mono" aria-hidden="true">${offset === 0 ? '03' : '02'}</span><h3 class="project-name"></h3></header><p class="project-category"></p><p class="project-description"></p><div class="project-card-actions"><span class="project-card-note">${currentLang === 'ar' ? 'مساهمة مهنية' : 'Professional contribution'}</span><a class="btn btn-outline project-open-detail" href="projects/${item.slug}/">${currentLang === 'ar' ? 'عرض المشروع' : 'View Project'}</a></div>`;
                 card.querySelector('.project-name').textContent = item.name;
                 card.querySelector('.project-category').textContent = item.category;
                 card.querySelector('.project-description').textContent = item.desc;

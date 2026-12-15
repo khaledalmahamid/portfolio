@@ -288,5 +288,7 @@
     };
 
     Object.assign(translations.en.projects, enProjects);
-    Object.assign(translations.ar.projects, enProjects);
+    Object.entries(enProjects).forEach(([key, value]) => {
+        if (!translations.ar.projects[key]) translations.ar.projects[key] = value;
+    });
 })();
