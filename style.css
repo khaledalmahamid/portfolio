@@ -132,3 +132,10 @@ main{padding-top:var(--nav-height)}section[id]{scroll-margin-top:calc(var(--nav-
 .hero-subtitle,.hero-intro,.hero-tech{text-align:center}
 .nav-toggle{gap:0}
 .nav-toggle__svg{width:17px;height:17px;display:block}
+
+@media (min-width:1101px){
+  .projects-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .project-card--featured[data-project="brain"]{grid-column:1 / -1}
+  .project-card--featured:not([data-project="brain"]){grid-column:span 3}
+  .project-card:not(.project-card--featured){grid-column:span 2}
+}
