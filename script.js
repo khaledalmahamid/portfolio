@@ -65,11 +65,78 @@
         });
         updatePhoneDisplays();
         applyProjectTechTags();
+        renderTechnicalSkills();
+        applyExperienceTranslations();
         document.querySelectorAll('[data-i18n-aria]').forEach((el) => {
             const key = el.getAttribute('data-i18n-aria');
             const value = getTranslation(key);
             if (value && value !== key) el.setAttribute('aria-label', value);
         });
+    }
+
+    function renderTechnicalSkills() {
+        const grid = document.querySelector('[data-skill-grid]');
+        if (!grid || typeof technicalSkills === 'undefined') return;
+        grid.replaceChildren();
+        technicalSkills[currentLang].forEach(([title, items], index) => {
+            const card = document.createElement('article');
+            card.className = 'skill-card';
+            card.innerHTML = `<header class="skill-card-head"><span class="skill-card-index mono" aria-hidden="true">${String(index + 1).padStart(2, '0')}</span><h3 class="skill-category"></h3></header><ul class="skill-tags"></ul>`;
+            card.querySelector('.skill-category').textContent = title;
+            const list = card.querySelector('.skill-tags');
+            items.forEach((item) => {
+                const li = document.createElement('li');
+                li.textContent = item;
+                list.appendChild(li);
+            });
+            grid.appendChild(card);
+        });
+    }
+
+    function applyExperienceTranslations() {
+        if (typeof experienceTranslations === 'undefined') return;
+        const copy = experienceTranslations[currentLang];
+        Object.entries(copy).forEach(([role, values]) => {
+            Object.entries(values).forEach(([field, value]) => {
+                const selector = `[data-i18n="experience.${role}.${field}"]`;
+                document.querySelectorAll(selector).forEach((el) => { el.textContent = value; });
+            });
+        });
+    }
+
+    function addProjectHierarchy() {
+        const grid = document.querySelector('.projects-grid');
+        if (!grid) return;
+        if (grid.dataset.hierarchical) {
+            const labels = grid.querySelectorAll('.projects-group-label');
+            if (labels[0]) labels[0].textContent = currentLang === 'ar' ? 'المشاريع المميزة' : 'Featured Projects';
+            if (labels[1]) labels[1].textContent = currentLang === 'ar' ? 'مشاريع إضافية ومفاهيم واجهات' : 'Additional Projects & UI Concepts';
+            return;
+        }
+        grid.dataset.hierarchical = 'true';
+        const first = grid.querySelector('[data-project="brain"]');
+        const concepts = grid.querySelector('[data-project="bookly"]');
+        const label = (text, extra) => { const el = document.createElement('h3'); el.className = `projects-group-label ${extra || ''}`; el.textContent = text; return el; };
+        if (first) first.before(label(currentLang === 'ar' ? 'المشاريع المميزة' : 'Featured Projects'));
+        if (first) {
+            const featured = [
+                { id: 'bank-jordan', name: currentLang === 'ar' ? 'بنك الأردن' : 'Bank of Jordan', category: currentLang === 'ar' ? 'تطبيق مصرفي مؤسسي' : 'Enterprise Mobile Banking Application', desc: currentLang === 'ar' ? 'تحديث تطبيق مصرفي مؤسسي وتطوير ميزات باستخدام Flutter وClean Architecture والتكامل الأصلي.' : 'Enterprise mobile banking modernization and feature development using Flutter, Clean Architecture, and native integration.' },
+                { id: 'crm-application', name: currentLang === 'ar' ? 'تطبيق CRM' : 'CRM Application', category: currentLang === 'ar' ? 'إدارة علاقات العملاء' : 'Customer Relationship Management', desc: currentLang === 'ar' ? 'تجربة جوال موثوقة مع سلوك Online/Offline وتخزين محلي وتخزين مؤقت ومزامنة.' : 'Reliable mobile experience with online/offline behavior, local data handling, caching, and synchronization.' }
+            ];
+            featured.reverse().forEach((item, offset) => {
+                const card = document.createElement('article');
+                card.className = 'project-card project-card--featured project-card--compact';
+                card.dataset.project = item.id;
+                card.innerHTML = `<header class="project-card-head"><span class="project-card-index mono" aria-hidden="true">${offset === 0 ? '03' : '02'}</span><h3 class="project-name"></h3></header><p class="project-category"></p><p class="project-description"></p><div class="project-card-actions"><span class="project-card-note">${currentLang === 'ar' ? 'مساهمة مهنية' : 'Professional contribution'}</span></div>`;
+                card.querySelector('.project-name').textContent = item.name;
+                card.querySelector('.project-category').textContent = item.category;
+                card.querySelector('.project-description').textContent = item.desc;
+                first.after(card);
+            });
+        }
+        if (concepts) concepts.before(label(currentLang === 'ar' ? 'مشاريع إضافية ومفاهيم واجهات' : 'Additional Projects & UI Concepts', 'projects-group-label--secondary'));
+        grid.querySelector('[data-project="expert"] .project-name')?.replaceChildren(document.createTextNode(currentLang === 'ar' ? 'Experts World' : 'Experts World'));
+        grid.querySelector('[data-project="nick"] .project-name')?.replaceChildren(document.createTextNode(currentLang === 'ar' ? 'Nickname Lab' : 'Nickname Lab'));
     }
 
     function initProjectStoreLinks() {
@@ -78,8 +145,12 @@
             const iosUrl = card.getAttribute('data-ios-url');
             const androidBtn = card.querySelector('[data-store="android"]');
             const iosBtn = card.querySelector('[data-store="ios"]');
-            if (androidBtn && androidUrl != null) androidBtn.setAttribute('href', androidUrl);
-            if (iosBtn && iosUrl != null) iosBtn.setAttribute('href', iosUrl);
+            if (androidBtn && (!androidUrl || androidUrl === '#')) androidBtn.remove();
+            else if (androidBtn) androidBtn.setAttribute('href', androidUrl);
+            if (iosBtn && (!iosUrl || iosUrl === '#')) iosBtn.remove();
+            else if (iosBtn) iosBtn.setAttribute('href', iosUrl);
+            const stores = card.querySelector('.project-card-actions__stores');
+            if (stores && !stores.querySelector('a')) stores.remove();
         });
     }
 
@@ -122,6 +193,7 @@
         document.body.classList.toggle('lang-ar', lang === 'ar');
         if (langCurrent) langCurrent.textContent = lang === 'en' ? 'EN' : 'AR';
         applyTranslations();
+        addProjectHierarchy();
         updateThemeIcon();
     }
 
@@ -229,6 +301,7 @@
     }
 
     function init() {
+        document.getElementById('tools')?.remove();
         setTheme(currentTheme);
         setLanguage(currentLang);
         if (typeof translations !== 'undefined') {

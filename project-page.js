@@ -241,6 +241,7 @@
     }
 
     function init() {
+        document.querySelectorAll('a[href*="#tools"]').forEach((link) => link.closest('li')?.remove());
         const slug = getSlugFromPage();
         const routeMeta = slug ? window.projectRoutes.bySlug[slug] : null;
         if (!routeMeta) {

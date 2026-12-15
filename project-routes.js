@@ -3,7 +3,7 @@
  */
 window.projectRoutes = {
     bySlug: {
-        brainogram: { id: 'brain', index: '01', stores: true, webShotsTitle: null },
+        brainogram: { id: 'brain', index: '01', stores: false, webShotsTitle: null },
         bookly: { id: 'bookly', index: '02', stores: false, webShotsTitle: null },
         pulse: { id: 'pulse', index: '03', stores: false, webShotsTitle: null },
         haven: { id: 'haven', index: '04', stores: false, webShotsTitle: null },
@@ -13,13 +13,13 @@ window.projectRoutes = {
         medora: { id: 'medora', index: '08', stores: false, webShotsTitle: null },
         nova: { id: 'nova', index: '09', stores: false, webShotsTitle: null },
         driveon: { id: 'driveon', index: '10', stores: false, webShotsTitle: null },
-        taxik: { id: 'taxi', index: '11', stores: true, webShotsTitle: null },
-        'expert-world': { id: 'expert', index: '12', stores: true, webShotsTitle: null },
-        gamecard: { id: 'game', index: '13', stores: true, webShotsTitle: null },
-        'elegant-flower': { id: 'flower', index: '14', stores: true, webShotsTitle: null },
-        nicknamelab: { id: 'nick', index: '15', stores: true, webShotsTitle: null },
-        masrafji: { id: 'masraf', index: '16', stores: true, webShotsTitle: null },
-        washapp: { id: 'wash', index: '17', stores: true, webShotsTitle: null }
+        taxik: { id: 'taxi', index: '11', stores: false, webShotsTitle: null },
+        'expert-world': { id: 'expert', index: '12', stores: false, webShotsTitle: null },
+        gamecard: { id: 'game', index: '13', stores: false, webShotsTitle: null },
+        'elegant-flower': { id: 'flower', index: '14', stores: false, webShotsTitle: null },
+        nicknamelab: { id: 'nick', index: '15', stores: false, webShotsTitle: null },
+        masrafji: { id: 'masraf', index: '16', stores: false, webShotsTitle: null },
+        washapp: { id: 'wash', index: '17', stores: false, webShotsTitle: null }
     }
 };
 

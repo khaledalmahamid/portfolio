@@ -8,9 +8,9 @@ const translations = {
         nav: { about: 'About', skills: 'Skills', services: 'Services', projects: 'Projects', experience: 'Experience', education: 'Education', tools: 'Tools', contact: 'Contact' },
         common: { name: 'Khaled Almahamid' },
         hero: {
-            subtitle: 'Senior Software Developer',
-            intro: 'I design and build scalable software, from mobile applications and backend services to complete digital platforms.',
-            tech: 'Flutter · Dart · BLoC/Cubit · Clean Architecture · REST APIs · PostgreSQL · Firebase',
+            subtitle: 'Senior Software Engineer | Flutter Specialist',
+            intro: 'I design and build scalable mobile applications, backend services, and complete digital products, with a focus on software architecture, security, performance, and maintainability.',
+            tech: 'Flutter · Dart · Clean Architecture · BLoC/Cubit · REST APIs · Native Integration',
             highlight1: 'Production Mobile Apps',
             highlight2: 'Backend API Integration',
             highlight3: 'Android & iOS',
@@ -20,9 +20,9 @@ const translations = {
         },
         about: {
             title: 'About Me',
-            p1: 'Senior Software Developer with 4+ years of professional experience designing and building production software across ride-hailing, fintech, and e-commerce.',
-            p2: 'Specializes in mobile application development, Flutter, software architecture, API design and integration, databases, and reusable, maintainable codebases.',
-            p3: 'Comfortable owning products end-to-end from system design and backend services through CI/CD and production deployment, with hands-on experience in Node.js, Python/FastAPI, Firebase, payments, and real-time features.'
+            p1: 'I am a Senior Software Engineer specializing in Flutter and mobile application development, with 5 years of professional experience building and delivering applications across banking, fintech, e-commerce, ride-hailing, and enterprise platforms.',
+            p2: 'My experience focuses on scalable software architecture, mobile security, performance optimization, native platform integration, and modernizing existing applications.',
+            p3: 'I translate business requirements into technical solutions, coordinate development within small technical teams, and manage the software lifecycle from architecture and implementation to testing and production deployment. My backend and AI-assisted engineering experience complements my primary mobile specialization.'
         },
         skills: {
             title: 'Skills',
@@ -96,12 +96,12 @@ const translations = {
                 l1: 'Engineered with Flutter using Clean Architecture and a Flutter–Native bridge (Kotlin) for advanced native features.',
                 l2: 'Google Maps & Places for location search, custom animated markers, route polylines, and live location streaming.',
                 l3: 'Real-time ride sync via Firebase Realtime Database / Firestore plus hardened REST API integrations.',
-                l4: 'CI/CD, Crashlytics, App Aliases, and unit & integration testing to ship a ~18MB production build.',
+                l4: 'CI/CD, Crashlytics, and unit & integration testing to ship a compact production build.',
                 l5: 'Smooth driver marker animation with bearing and live location streaming for real-time tracking accuracy.',
                 tech: 'Flutter • Kotlin bridge • Clean Architecture • Google Maps & Places • Firebase RTDB / Firestore • REST • CI/CD • Crashlytics'
             },
             expert: {
-                name: 'Expert World App',
+                name: 'Experts World',
                 desc: 'Marketing & service booking platform with real-time chat, video & voice calls.',
                 l1: 'Built a multi-role app with real-time chat, video & voice calls via Agora.',
                 l2: 'Designed scalable UI/UX for service booking, notifications, and interactions, connecting backend APIs for booking management and push notifications.',
@@ -133,7 +133,7 @@ const translations = {
                 tech: 'Flutter • Clean Architecture • Social auth • Multi-payment • REST APIs'
             },
             nick: {
-                name: 'NicknameLab App',
+                name: 'Nickname Lab',
                 desc: 'Text styling and nickname generator with Google Ads and offline SQLite storage.',
                 l1: 'Creative text styles, symbols, and nickname presets with lightweight generation pipelines.',
                 l2: 'Google Ads monetization across banner, interstitial, and rewarded placements.',
@@ -181,7 +181,7 @@ const translations = {
                 date: 'Feb 2022 – Jan 2026',
                 l1: 'Managed the full lifecycle of 8+ applications — from requirements and architecture to App Store and Google Play deployment.',
                 l2: 'Collaborated with designers, backend teams, and stakeholders to deliver solutions on schedule.',
-                l3: 'Cut app sizes by up to 60% and improved performance through code optimization, asset compression, and App Aliases.'
+                l3: 'Cut app sizes by up to 60% and improved performance through code and asset optimization.'
             },
             freelance: {
                 role: 'Flutter Developer',
@@ -232,16 +232,16 @@ const translations = {
         a11y: { skipToMain: 'Skip to main content' },
         footer: {
             copyright: '© 2026 Khaled Almahamid',
-            subtitle: 'Senior Software Developer — Amman, Jordan'
+            subtitle: 'Senior Software Engineer | Flutter Specialist — Amman, Jordan'
         }
     },
     ar: {
         nav: { about: 'نبذة', skills: 'المهارات', services: 'الخدمات', projects: 'المشاريع', experience: 'الخبرة', education: 'التعليم', tools: 'الأدوات', contact: 'تواصل' },
         common: { name: 'خالد المحاميد' },
         hero: {
-            subtitle: 'مطور برمجيات أول',
-            intro: 'أصمم وأبني برمجيات قابلة للتوسع، من تطبيقات الجوال والخدمات الخلفية إلى المنصات الرقمية المتكاملة.',
-            tech: 'Flutter · Dart · BLoC/Cubit · Clean Architecture · REST APIs · PostgreSQL · Firebase',
+            subtitle: 'مهندس برمجيات أول | متخصص Flutter',
+            intro: 'أصمم وأبني تطبيقات جوال وخدمات خلفية ومنتجات رقمية متكاملة قابلة للتوسع، مع التركيز على البنية البرمجية والأمان والأداء وقابلية الصيانة.',
+            tech: 'Flutter · Dart · Clean Architecture · BLoC/Cubit · REST APIs · Native Integration',
             highlight1: 'تطبيقات جوال للإنتاج',
             highlight2: 'تكامل واجهات API الخلفية',
             highlight3: 'أندرويد و iOS',
@@ -251,9 +251,9 @@ const translations = {
         },
         about: {
             title: 'نبذة عني',
-            p1: 'مطور برمجيات أول بأكثر من 4 سنوات من الخبرة المهنية في تصميم وبناء برمجيات إنتاجية في مجالات النقل والتكنولوجيا المالية والتجارة الإلكترونية.',
-            p2: 'متخصص في تطوير تطبيقات الجوال وFlutter وهندسة البرمجيات وتصميم وتكامل واجهات API وقواعد البيانات وقواعد الكود القابلة لإعادة الاستخدام والصيانة.',
-            p3: 'أمتلك خبرة في بناء المنتجات من تصميم الأنظمة والخدمات الخلفية إلى CI/CD والنشر الإنتاجي، باستخدام Node.js وPython/FastAPI وFirebase وأنظمة الدفع والميزات الفورية.'
+            p1: 'أنا مهندس برمجيات أول متخصص في Flutter وتطوير تطبيقات الجوال، مع 5 سنوات من الخبرة المهنية في بناء وتسليم تطبيقات في مجالات البنوك والتكنولوجيا المالية والتجارة الإلكترونية والنقل والمنصات المؤسسية.',
+            p2: 'تركز خبرتي على البنية البرمجية القابلة للتوسع وأمان تطبيقات الجوال وتحسين الأداء والتكامل مع المنصات الأصلية وتحديث التطبيقات القائمة.',
+            p3: 'أحوّل متطلبات العمل إلى حلول تقنية، وأنسّق التطوير ضمن فرق تقنية صغيرة، وأدير دورة حياة البرمجيات من البنية والتنفيذ إلى الاختبار والنشر الإنتاجي. وتكمل خبرتي في الخلفية وهندسة البرمجيات بمساعدة الذكاء الاصطناعي تخصصي الأساسي في تطبيقات الجوال.'
         },
         skills: {
             title: 'المهارات',
@@ -327,12 +327,12 @@ const translations = {
                 l1: 'هندسة بـ Flutter باستخدام Clean Architecture وجسر Flutter–Native (Kotlin) لميزات أصلية متقدمة.',
                 l2: 'Google Maps و Places للبحث عن الموقع، علامات متحركة مخصصة، خطوط المسار، وبث موقع مباشر.',
                 l3: 'مزامنة الرحلات الفورية عبر Firebase Realtime Database / Firestore وتكاملات REST API مُحكَمة.',
-                l4: 'CI/CD و Crashlytics و App Aliases واختبارات وحدة وتكامل لإصدار إنتاجي ~18MB.',
+                l4: 'CI/CD وCrashlytics واختبارات الوحدة والتكامل لإصدار إنتاجي مضغوط.',
                 l5: 'حركة سلسة لعلامة السائق بالاتجاه وبث موقع مباشر لدقة التتبع الفوري.',
                 tech: 'Flutter • جسر Kotlin • Clean Architecture • Google Maps و Places • Firebase RTDB / Firestore • REST • CI/CD • Crashlytics'
             },
             expert: {
-                name: 'تطبيق Expert World',
+                name: 'Experts World',
                 desc: 'منصة تسويق وحجز خدمات مع دردشة فورية ومكالمات فيديو وصوت.',
                 l1: 'بناء تطبيق متعدد الأدوار مع دردشة فورية ومكالمات فيديو وصوت عبر Agora.',
                 l2: 'تصميم واجهة قابلة للتوسع لحجز الخدمات والإشعارات والتفاعلات، مع ربط APIs الخلفية لإدارة الحجوزات وإشعارات الدفع.',
@@ -364,7 +364,7 @@ const translations = {
                 tech: 'Flutter • Clean Architecture • مصادقة اجتماعية • دفع متعدد • REST APIs'
             },
             nick: {
-                name: 'تطبيق NicknameLab',
+                name: 'Nickname Lab',
                 desc: 'تنسيق نصوص ومولّد ألقاب مع Google Ads وتخزين SQLite دون اتصال.',
                 l1: 'أنماط نصوص ورموز وقوالب ألقاب إبداعية مع مسارات توليد خفيفة.',
                 l2: 'ربح عبر Google Ads: بانر، بيني، ومكافأة.',
@@ -412,7 +412,7 @@ const translations = {
                 date: 'فبراير 2022 – يناير 2026',
                 l1: 'إدارة دورة حياة كاملة لأكثر من 8 تطبيقات — من المتطلبات والبنية إلى نشر App Store و Google Play.',
                 l2: 'التعاون مع المصممين وفرق الخلفية وأصحاب المصلحة لتسليم الحلول في الموعد.',
-                l3: 'تقليل حجم التطبيقات حتى 60% وتحسين الأداء عبر تحسين الكود وضغط الأصول و App Aliases.'
+                l3: 'تقليل حجم التطبيقات حتى 60% وتحسين الأداء عبر تحسين الكود والأصول.'
             },
             freelance: {
                 role: 'مطور Flutter',
@@ -463,7 +463,55 @@ const translations = {
         },
         footer: {
             copyright: '© 2026 خالد المحاميد',
-            subtitle: 'مطور برمجيات أول — عمان، الأردن'
+            subtitle: 'مهندس برمجيات أول | متخصص Flutter — عمان، الأردن'
         }
+    }
+};
+
+const technicalSkills = {
+    en: [
+        ['Mobile Development', ['Flutter', 'Dart', 'Android', 'iOS', 'Flutter Web', 'Responsive UI']],
+        ['Architecture & State Management', ['Clean Architecture', 'Feature-First Architecture', 'Dependency Injection', 'BLoC/Cubit', 'GetX', 'Reusable Components']],
+        ['Data Management', ['Online/Offline Strategies', 'SQLite', 'Caching & Synchronization', 'Optimistic Updates', 'Connectivity & Error Handling']],
+        ['Mobile Security', ['Google Play Integrity API', 'Certificate Pinning', 'Root/Jailbreak & Emulator Detection', 'Secure Storage', 'Code Obfuscation', 'Biometric Authentication']],
+        ['Performance Engineering', ['Flutter DevTools', 'Performance Profiling', 'Pagination', 'Rendering & Asset Optimization', 'App Size Optimization', 'Isolates']],
+        ['Native Integration', ['Method & Event Channels', 'Kotlin', 'Swift', 'Bluetooth & Printing', 'Background Location & Services', 'Camera & Microphone', 'Deep Linking']],
+        ['Networking', ['REST APIs', 'WebSockets', 'Dio', 'Interceptors', 'Token Refresh', 'Real-Time Systems', 'Agora (Video & Voice Calling)']],
+        ['Firebase & Integrations', ['Authentication', 'Firestore', 'Realtime Database', 'Cloud Functions', 'FCM', 'Crashlytics', 'Performance Monitoring', 'Google Maps', 'Places API', 'AdMob']],
+        ['Payments', ['RevenueCat', 'Stripe', 'PayPal', 'Apple Pay', 'Google Pay', 'Zain Cash', 'Orange Money', 'Umniah', 'Dinarak']],
+        ['Testing & Release Engineering', ['Unit, Widget & Integration Testing', 'Git/GitHub', 'CI/CD', 'Fastlane', 'Build Flavors', 'Environment Configuration', 'App Store & Google Play Deployment']],
+        ['Backend & Infrastructure', ['Node.js', 'NestJS', 'Python', 'FastAPI', 'PostgreSQL', 'Redis', 'Docker']],
+        ['AI-Assisted Software Engineering', ['Agentic Development', 'Context Engineering', 'Agent Skills & Rules', 'MCP Integration', 'Context & Token Optimization', 'Claude Code', 'Codex', 'Cursor']]
+    ],
+    ar: [
+        ['تطوير تطبيقات الجوال', ['Flutter', 'Dart', 'Android', 'iOS', 'Flutter Web', 'واجهات متجاوبة']],
+        ['البنية وإدارة الحالة', ['Clean Architecture', 'Feature-First Architecture', 'حقن الاعتماديات', 'BLoC/Cubit', 'GetX', 'مكونات قابلة لإعادة الاستخدام']],
+        ['إدارة البيانات', ['استراتيجيات الاتصال وعدم الاتصال', 'SQLite', 'التخزين المؤقت والمزامنة', 'التحديثات المتفائلة', 'الاتصال ومعالجة الأخطاء']],
+        ['أمان تطبيقات الجوال', ['Google Play Integrity API', 'Certificate Pinning', 'كشف Root/Jailbreak والمحاكيات', 'التخزين الآمن', 'إخفاء الكود', 'المصادقة الحيوية']],
+        ['هندسة الأداء', ['Flutter DevTools', 'تحليل الأداء', 'Pagination', 'تحسين الرسم والأصول', 'تحسين حجم التطبيق', 'Isolates']],
+        ['التكامل الأصلي', ['Method & Event Channels', 'Kotlin', 'Swift', 'Bluetooth والطباعة', 'الموقع والخدمات في الخلفية', 'الكاميرا والميكروفون', 'Deep Linking']],
+        ['الشبكات', ['REST APIs', 'WebSockets', 'Dio', 'Interceptors', 'تحديث الرموز', 'الأنظمة الفورية', 'Agora للمكالمات']],
+        ['Firebase والتكاملات', ['Authentication', 'Firestore', 'Realtime Database', 'Cloud Functions', 'FCM', 'Crashlytics', 'مراقبة الأداء', 'Google Maps', 'Places API', 'AdMob']],
+        ['المدفوعات', ['RevenueCat', 'Stripe', 'PayPal', 'Apple Pay', 'Google Pay', 'Zain Cash', 'Orange Money', 'Umniah', 'Dinarak']],
+        ['الاختبار والإصدار', ['اختبارات Unit وWidget وIntegration', 'Git/GitHub', 'CI/CD', 'Fastlane', 'Build Flavors', 'إعداد البيئات', 'النشر على المتاجر']],
+        ['الخلفية والبنية التحتية', ['Node.js', 'NestJS', 'Python', 'FastAPI', 'PostgreSQL', 'Redis', 'Docker']],
+        ['هندسة البرمجيات بمساعدة الذكاء الاصطناعي', ['التطوير الوكيلي', 'هندسة السياق', 'قواعد ومهارات الوكلاء', 'تكامل MCP', 'تحسين السياق والرموز', 'Claude Code', 'Codex', 'Cursor']]
+    ]
+};
+
+const experienceTranslations = {
+    en: {
+        psut: { role: 'Flutter Development Trainer', company: 'Princess Sumaya University for Technology (PSUT) — Training Center', date: 'Dec 2026', meta: 'Amman, Jordan', l1: 'Deliver an 80-hour training program covering Flutter development, software architecture, development best practices, and AI-assisted software engineering.', l2: 'Guide trainees through hands-on exercises, practical mobile application development, and effective use of AI tools throughout the software development lifecycle.' },
+        boj: { company: 'Bank of Jordan', date: 'May 2026 – Present', l1: 'Contribute to modernizing the mobile banking application using Clean Architecture, BLoC, and reusable components.', l2: 'Develop new features from scratch and enhance existing application functionality.', l3: 'Refactor legacy code and resolve bugs across Flutter and native Android and iOS implementations; implement Google Play Integrity API and native integrations using Method Channels, Kotlin, and Swift.' },
+        hrglobal: { company: 'HR Global For Business Development', date: 'Apr 2026 – May 2026', l1: 'Maintained multiple production mobile applications as the sole mobile developer.', l2: 'Developed new features, resolved existing issues, and built new mobile applications from scratch.', l3: 'Managed the mobile development lifecycle for assigned products using maintainable software architecture.' },
+        recovery: { role: 'Flutter Developer & IT Team Leader', l1: 'Led a small IT team, gathering client requirements and translating business needs into actionable technical specifications.', l2: 'Broke approved requirements into development tasks, coordinated task allocation across the team, and contributed directly to implementation.', l3: 'Managed the full development lifecycle of 8+ Android and iOS applications and reduced application sizes by up to 60% through code and asset optimization.' },
+        freelance: { role: 'Freelance Flutter Developer', l1: 'Delivered 7+ Flutter applications across ride-hailing, fintech, e-commerce, and other business domains.', l2: 'Developed mobile applications involving real-time tracking, financial workflows, and merchant management.', l3: 'Integrated payment gateways, third-party services, and backend APIs, contributing to end-to-end product delivery where required.' }
+    },
+    ar: {
+        psut: { role: 'مدرب تطوير Flutter', company: 'جامعة الأميرة سمية للتكنولوجيا — مركز التدريب', date: 'ديسمبر 2026', meta: 'عمان، الأردن', l1: 'تقديم برنامج تدريبي مدته 80 ساعة يغطي تطوير Flutter والبنية البرمجية وأفضل ممارسات التطوير وهندسة البرمجيات بمساعدة الذكاء الاصطناعي.', l2: 'إرشاد المتدربين خلال التمارين العملية وتطوير تطبيقات الجوال والاستخدام الفعال لأدوات الذكاء الاصطناعي في دورة حياة تطوير البرمجيات.' },
+        boj: { company: 'بنك الأردن', date: 'مايو 2026 – حتى الآن', l1: 'المساهمة في تحديث تطبيق الخدمات المصرفية باستخدام Clean Architecture وBLoC والمكونات القابلة لإعادة الاستخدام.', l2: 'تطوير ميزات جديدة من الصفر وتحسين وظائف التطبيق الحالية.', l3: 'إعادة هيكلة الكود القديم وحل الأخطاء في Flutter وAndroid وiOS، وتطبيق Google Play Integrity API والتكاملات الأصلية باستخدام Method Channels وKotlin وSwift.' },
+        hrglobal: { company: 'HR Global For Business Development', date: 'أبريل 2026 – مايو 2026', l1: 'صيانة عدة تطبيقات جوال إنتاجية بصفتي المطور الوحيد للجوال.', l2: 'تطوير ميزات جديدة وحل المشكلات وبناء تطبيقات جوال جديدة من الصفر.', l3: 'إدارة دورة تطوير الجوال للمنتجات المسندة باستخدام بنية برمجية قابلة للصيانة.' },
+        recovery: { role: 'مطور Flutter وقائد فريق تقنية المعلومات', l1: 'قيادة فريق تقنية معلومات صغير وجمع متطلبات العملاء وتحويل احتياجات العمل إلى مواصفات تقنية قابلة للتنفيذ.', l2: 'تقسيم المتطلبات المعتمدة إلى مهام تطوير وتنسيق توزيعها ضمن الفريق والمشاركة المباشرة في التنفيذ.', l3: 'إدارة دورة تطوير أكثر من 8 تطبيقات Android وiOS وتقليل أحجام التطبيقات حتى 60% عبر تحسين الكود والأصول.' },
+        freelance: { role: 'مطور Flutter مستقل', l1: 'تسليم أكثر من 7 تطبيقات Flutter في النقل والتكنولوجيا المالية والتجارة الإلكترونية ومجالات أعمال أخرى.', l2: 'تطوير تطبيقات جوال تتضمن التتبع الفوري وسير العمل المالي وإدارة التجار.', l3: 'تكامل بوابات الدفع وخدمات الطرف الثالث وواجهات الخلفية والمساهمة في تسليم المنتجات من البداية إلى النهاية عند الحاجة.' }
     }
 };
