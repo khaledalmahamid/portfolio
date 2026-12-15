@@ -2,7 +2,7 @@
 
 ## Overall status
 
-**PASS**. The approved CV PDF has been replaced without modification, the portfolio validation matrix passes, the final changes are ready for direct deployment to `origin/main`, and production verification is pending only the final GitHub Pages propagation check for the replacement file.
+**PASS**. The approved CV PDF has been replaced without modification, the portfolio validation matrix passes, the validated changes are pushed to `origin/main`, and GitHub Pages serves the exact approved PDF byte-for-byte.
 
 ## Implementation completed
 
@@ -128,12 +128,13 @@ Representative artifacts include:
 - Initial modernization commit: `5236f79`.
 - Validation, shared project-detail fixes, verified links, and screenshots: `eac6f33`.
 - Production verification report: `d96fe85`.
-- CV closure commit: to be recorded after the final validated commit is created and pushed.
+- CV closure commit: `1fbcef8f0c9ec59378f517e080659d248979e2c9` (`Replace portfolio CV with approved PDF`).
+- Remote `origin/main` verified at `1fbcef8f0c9ec59378f517e080659d248979e2c9`.
 - Unrelated existing worktree changes were preserved: deletion of `scripts/generate-project-pages.py`, added `assets/projects/*/upwork/` directories, and `scripts/sync-project-screens.sh`.
-- GitHub Pages production verification for the replacement PDF: pending final push and propagation check.
+- GitHub Pages production verification: **PASS**. After propagation, the downloaded production PDF SHA-256 is `ea63d34de72214ae5c69fe612ca1a236bda62a55c1c3ebd60f7efeeaceb96a54`, identical to the local repository file and supplied attachment. The live homepage contains the approved title and 5-year copy; the Bank of Jordan and CRM routes returned successfully.
 - Production URL verified: `https://khaledalmahamid.github.io/portfolio/`.
 
 ## Remaining limitations
 
 - LinkedIn blocks automated validation with a `999` response; the user-provided URL remains in place and was not replaced with an unverifiable alternative.
-- Final production status and the closure commit hash are recorded below after the direct push and GitHub Pages checksum verification.
+- No unresolved blockers remain for the requested acceptance criteria.
