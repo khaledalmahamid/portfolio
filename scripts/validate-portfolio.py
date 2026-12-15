@@ -63,6 +63,10 @@ with sync_playwright() as p:
                 missing_assets.append((page.url, src, response.status))
     cv_response = context.request.get(ROOT + 'Khaled_Almahamid_Senior_Flutter_Developer_CV.pdf', fail_on_status_code=False)
     assert cv_response.status == 200, f'CV download failed: {cv_response.status}'
+    with page.expect_download() as download_info:
+        page.locator('a[download][href*="Khaled_Almahamid_Senior_Flutter_Developer_CV.pdf"]').click()
+    cv_download = download_info.value
+    assert cv_download.suggested_filename == 'Khaled_Almahamid_Senior_Flutter_Developer_CV.pdf', cv_download.suggested_filename
 
     detail_results = {}
     for slug in ALL_ROUTES:

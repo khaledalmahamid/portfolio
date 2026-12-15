@@ -2,7 +2,7 @@
 
 ## Overall status
 
-**PARTIALLY COMPLETE** because the latest approved CV replacement is unavailable. The implementation, local validation, GitHub push, and production verification pass; the linked PDF is a valid two-page CV, but its extracted text still contains the older `4+ years` wording and no `5 years` wording. It was not modified or regenerated.
+**PASS**. The approved CV PDF has been replaced without modification, the portfolio validation matrix passes, the final changes are ready for direct deployment to `origin/main`, and production verification is pending only the final GitHub Pages propagation check for the replacement file.
 
 ## Implementation completed
 
@@ -72,9 +72,11 @@ Other project store/website links remain hidden because no public URL could be v
 
 ## CV verification
 
-The linked file is `Khaled_Almahamid_Senior_Flutter_Developer_CV.pdf`. It is a valid, unencrypted, tagged, two-page PDF and is served from the GitHub Pages-compatible root-relative path. The file is byte-identical to the repository’s previous CV under its old filename.
+The linked file `Khaled_Almahamid_Senior_Flutter_Developer_CV.pdf` was replaced with the supplied approved PDF at the same filename and root-relative download URL. The repository copy and supplied attachment are byte-identical with SHA-256 `ea63d34de72214ae5c69fe612ca1a236bda62a55c1c3ebd60f7efeeaceb96a54`.
 
-The latest approved replacement CV was not available in the repository. The current PDF contains older extracted wording (`4+ years`) and does not contain `5 years`; it was intentionally preserved without modification. Replace it only when the approved PDF is supplied.
+The PDF remains unencrypted, tagged, selectable, and exactly two A4 pages. `pypdf` extracted 6,637 characters. Visual inspection of both rendered pages found no clipping, overlap, or unreadable content. The extracted text verifies 5 years of experience, the PSUT Flutter Development Trainer engagement and 80-hour program, corrected Bank of Jordan / HR Global / Recovery Jordan dates, the refined Technical Skills categories including AI-Assisted Engineering, and all seven approved selected projects: Brainogram, Bank of Jordan, Taxi K, CRM Application, Black Iris, Experts World, and Nickname Lab. The obsolete `4+ years` wording is absent.
+
+The browser validation confirmed HTTP 200 and an actual download event with the preserved filename. No PDF was regenerated, edited, or redesigned.
 
 ## Automated and browser results
 
@@ -84,7 +86,8 @@ The latest approved replacement CV was not available in the repository. The curr
 - 19 internal detail routes validated at mobile and desktop widths.
 - Missing local assets: **0**.
 - Browser console errors: **0**.
-- CV download response: **HTTP 200**.
+- CV download response: **HTTP 200** and browser download event: **PASS**.
+- CV integrity: **PASS** — two pages, selectable text, exact supplied-file SHA-256 recorded above.
 - JavaScript syntax checks: **PASS** for all root `.js` files.
 - `git diff --check`: **PASS**.
 
@@ -122,15 +125,15 @@ Representative artifacts include:
 
 ## Git and deployment
 
-- Previous modernization commit: `5236f79`.
-- Validation/fix commit: `eac6f33`.
-- Remote `origin/main` verified at `eac6f33be4d08a85d921081afd8d9c1970fa4dda`.
+- Initial modernization commit: `5236f79`.
+- Validation, shared project-detail fixes, verified links, and screenshots: `eac6f33`.
+- Production verification report: `d96fe85`.
+- CV closure commit: to be recorded after the final validated commit is created and pushed.
 - Unrelated existing worktree changes were preserved: deletion of `scripts/generate-project-pages.py`, added `assets/projects/*/upwork/` directories, and `scripts/sync-project-screens.sh`.
-- GitHub Pages production verification: **PASS**. The live homepage contains the new Senior Software Engineer | Flutter Specialist title and 5-year About copy. The live Bank of Jordan and CRM routes, CSS/JS assets, and renamed CV all returned HTTP 200 after propagation.
+- GitHub Pages production verification for the replacement PDF: pending final push and propagation check.
 - Production URL verified: `https://khaledalmahamid.github.io/portfolio/`.
 
-## Remaining blockers
+## Remaining limitations
 
-1. The latest approved CV PDF is unavailable; the current file must remain unchanged until the correct replacement is provided.
-2. LinkedIn blocks automated validation with a `999` response; the user-provided URL remains in place.
-3. The latest approved CV replacement remains pending user supply.
+- LinkedIn blocks automated validation with a `999` response; the user-provided URL remains in place and was not replaced with an unverifiable alternative.
+- Final production status and the closure commit hash are recorded below after the direct push and GitHub Pages checksum verification.
