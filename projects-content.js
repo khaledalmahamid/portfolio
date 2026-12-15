@@ -231,10 +231,10 @@
             name: 'NOVA — Fashion E-Commerce Store',
             subtitle: 'A Seamless Fashion Shopping Experience Across Web & Mobile.',
             cardDesc:
-                'NOVA is a modern fashion e-commerce concept designed to deliver a seamless shopping experience across web and mobile platforms. The project features a minimalist design, curated clothing collections, intuitive product browsing, advanced filtering, a streamlined checkout experience, and real-time-style order tracking. The goal is to create a consistent and elegant shopping experience that makes discovering and purchasing everyday fashion simple and enjoyable..',
+                'NOVA is a modern fashion e-commerce product designed to deliver a seamless shopping experience across web and mobile platforms. The project features a minimalist design, curated clothing collections, intuitive product browsing, advanced filtering, a streamlined checkout experience, and real-time-style order tracking. The goal is to create a consistent and elegant shopping experience that makes discovering and purchasing everyday fashion simple and enjoyable..',
             cardLead: 'A Seamless Fashion Shopping Experience Across Web & Mobile.',
             body:
-                'NOVA is a modern fashion e-commerce concept designed to deliver a seamless shopping experience across web and mobile platforms. The project features a minimalist design, curated clothing collections, intuitive product browsing, advanced filtering, a streamlined checkout experience, and real-time-style order tracking.\n\nThe goal is to create a consistent and elegant shopping experience that makes discovering and purchasing everyday fashion simple and enjoyable.',
+                'NOVA is a modern fashion e-commerce product designed to deliver a seamless shopping experience across web and mobile platforms. The project features a minimalist design, curated clothing collections, intuitive product browsing, advanced filtering, a streamlined checkout experience, and real-time-style order tracking.\n\nThe goal is to create a consistent and elegant shopping experience that makes discovering and purchasing everyday fashion simple and enjoyable.',
             tech:
                 'Flutter • Dart • Next.js • React • TypeScript • REST API • PostgreSQL • Firebase • Google Pay • Apple Pay • Responsive Web Development • Cross-Platform App Development',
             shots: {

@@ -97,3 +97,28 @@ main{padding-top:var(--nav-height)}section[id]{scroll-margin-top:calc(var(--nav-
   .project-page__highlights{order:2}.project-page__tech{order:3}.project-page__stores{order:4}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{transition:none!important}}
+
+/* Responsive polish: keep the identity centered, give projects the full grid, and let the header breathe. */
+.hero-subtitle{margin-inline:auto;text-align:center}
+.projects-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.project-card,.project-card--featured{grid-column:span 1}
+@media (min-width:701px){
+  .hero-subtitle{max-width:none;white-space:nowrap}
+}
+@media (max-width:1100px) and (min-width:701px){
+  .projects-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:900px) and (min-width:701px){
+  .nav-container{width:min(100% - 32px,var(--container))}
+  .nav-menu{position:absolute;inset:var(--nav-height) 0 auto;display:none;flex-direction:column;align-items:stretch;gap:0;padding:12px 16px 20px;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
+  .nav-menu.active{display:flex}
+  .nav-menu a{display:block;padding:12px 0}
+  .nav-menu a:after{display:none}
+  .nav-toggle{display:grid}
+  .nav-trailing{margin-inline-start:auto}
+}
+@media (max-width:700px){
+  .hero-subtitle{max-width:28ch;margin-inline:auto}
+  .projects-grid{grid-template-columns:1fr}
+  .project-card,.project-card--featured{grid-column:auto}
+}

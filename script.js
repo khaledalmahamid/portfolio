@@ -110,7 +110,7 @@
         if (grid.dataset.hierarchical) {
             const labels = grid.querySelectorAll('.projects-group-label');
             if (labels[0]) labels[0].textContent = currentLang === 'ar' ? 'المشاريع المميزة' : 'Featured Projects';
-            if (labels[1]) labels[1].textContent = currentLang === 'ar' ? 'مشاريع إضافية ومفاهيم واجهات' : 'Additional Projects & UI Concepts';
+            if (labels[1]) labels[1].textContent = currentLang === 'ar' ? 'مشاريع إضافية' : 'Additional Projects';
             return;
         }
         grid.dataset.hierarchical = 'true';
@@ -134,7 +134,7 @@
                 first.after(card);
             });
         }
-        if (concepts) concepts.before(label(currentLang === 'ar' ? 'مشاريع إضافية ومفاهيم واجهات' : 'Additional Projects & UI Concepts', 'projects-group-label--secondary'));
+        if (concepts) concepts.before(label(currentLang === 'ar' ? 'مشاريع إضافية' : 'Additional Projects', 'projects-group-label--secondary'));
         grid.querySelector('[data-project="expert"] .project-name')?.replaceChildren(document.createTextNode(currentLang === 'ar' ? 'Experts World' : 'Experts World'));
         grid.querySelector('[data-project="nick"] .project-name')?.replaceChildren(document.createTextNode(currentLang === 'ar' ? 'Nickname Lab' : 'Nickname Lab'));
     }
